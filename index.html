@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Speech to Text + Female Siri Voice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Speech ↔ Text</h1>
+
+<button id="start-btn" class="btn">Start Recording</button>
+<p id="status"></p>
+<div id="output">Speech will appear here...</div>
+
+<h2>Text → Voice</h2>
+<textarea id="tts-input" placeholder="Type something…"></textarea>
+<button id="tts-btn" class="btn">Speak (Female Voice)</button>
+
+<!-- Siri Beep Sounds -->
+<audio id="start-sound" src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="></audio>
+<audio id="stop-sound" src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="></audio>
+
+<script src="script.js"></script>
+</body>
+</html> 

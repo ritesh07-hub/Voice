@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 8px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+#tts-btn {
+    background: #28a745;
+}
+
+#tts-btn:hover {
+    background: #1e7e34;
+}
+
+#output, #tts-input {
+    width: 80%;
+    max-width: 600px;
+    min-height: 120px;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    padding: 15px;
+    margin-top: 15px;
+    background: #fff;
+    font-size: 18px;
+}
+
+#status {
+    margin-top: 10px;
+    font-size: 18px;
+}
